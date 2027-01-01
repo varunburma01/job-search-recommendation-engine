@@ -59,3 +59,6 @@ Measured results from recorded_metrics.json:
 
 ## January 2027 restoration
 `search.py` now supports exact NumPy cosine fallback when FAISS is unavailable. See `current_evaluation.txt` and `current_tests.txt` for the fresh run in this workspace; `recorded_metrics.json`, `recorded_tests.txt` and `recorded_ranking_results.json` preserve older evidence. Existing `job_search.py` remains the separate minimal reconstruction. Re-running generates the `results/` directory.
+
+## Engineering guide
+See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage, and release gates.
