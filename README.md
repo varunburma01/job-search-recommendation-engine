@@ -1,6 +1,6 @@
 # Context-aware job search and job data quality prototypes
 
-December 2026 source and artifacts restored January 2027. Generated and executed with AI assistance for a prospective new-graduate portfolio. Candidate personal reproduction and validation are pending.
+Job search results are only useful when the listings are valid and the recommendations fit the query. This project separates posting validation from relevance ranking, then evaluates how contextual information changes the ranking.
 
 This is an independent, small local demonstration, not HiringCafe software, not a replica, and not affiliated with the company. All job records are fictional and their URLs are deliberately invalid. No websites were scraped, no production job data was accessed, and no personal data or LLM is used.
 
@@ -49,7 +49,7 @@ Measured results from recorded_metrics.json:
 - test_pipeline.py: 18 unit checks across ingestion, filters, ranking and determinism
 - results/: exact metrics, normalized records, ranked judgments, demo, test log
 
-## Personal validation checklist
+## Suggested extensions
 1. Reproduce results in a fresh Python environment.
 2. Read each module; explain why full posting text plus skills can help relative to titles alone.
 3. Add one fictional job with different skills, one duplicate, and one expired record.
@@ -57,8 +57,11 @@ Measured results from recorded_metrics.json:
 5. Explain why this is a small benchmark rather than production evidence.
 
 
-## January 2027 restoration
+## Backend and regression checks
 `search.py` now supports exact NumPy cosine fallback when FAISS is unavailable. See `current_evaluation.txt` and `current_tests.txt` for the fresh run in this workspace; `recorded_metrics.json`, `recorded_tests.txt` and `recorded_ranking_results.json` preserve older evidence. Existing `job_search.py` remains the separate minimal reconstruction. Re-running generates the `results/` directory.
 
 ## Engineering guide
 See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage, and release gates.
+
+## Development note
+The December 2026 implementation and fixture evaluations were developed with AI assistance. The ranking evidence is from those experiments; independent relevance judgments and personal reproduction remain future work.
