@@ -59,4 +59,17 @@ class PipelineTests(unittest.TestCase):
         a=self.search.rank("python job",["Python"],"junior","remote",75000)
         b=self.search.rank("python job",["Python"],"junior","remote",75000)
         self.assertEqual(a,b)
+    def test_empty_index(self):
+        self.assertEqual(JobSearch([]).rank("python", [], "junior", "any", 0), [])
+    def test_zero_and_negative_limit(self):
+        self.assertEqual(self.search.rank("python", [], "junior", "any", 0, k=0), [])
+        with self.assertRaises(ValueError): self.search.rank("python", [], "junior", "any", 0, k=-1)
+    def test_non_dict_input(self):
+        self.assertEqual(normalize(123), (None,"invalid"))
+    def test_url_credentials_rejected(self):
+        row=deepcopy(rows()[0]); row["url"]="https://demo:example@example.invalid/job"
+        self.assertEqual(normalize(row)[1],"invalid")
+    def test_invalid_port(self):
+        row=deepcopy(rows()[0]); row["url"]="https://example.invalid:notaport/job"
+        self.assertEqual(normalize(row)[1],"invalid")
 if __name__=="__main__":unittest.main(verbosity=2)

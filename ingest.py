@@ -26,7 +26,7 @@ def extract(html):
     return None
 
 def normalize(r,as_of=AS_OF):
-    if not r:return None,"invalid"
+    if not isinstance(r, dict) or not r:return None,"invalid"
     required=("id","title","description","employer","skills","seniority","work_mode","location","salary_min","source_type","posted","expires","url")
     if any(k not in r for k in required):return None,"invalid"
     try:
@@ -37,7 +37,9 @@ def normalize(r,as_of=AS_OF):
         if posted>as_of or expires<posted or r["seniority"] not in {"junior","mid","senior"} or r["work_mode"] not in {"remote","onsite","hybrid"}:raise ValueError()
         if type(r["salary_min"]) is not int or r["salary_min"]<1:raise ValueError()
         url=urlsplit(r["url"])
-        if url.scheme!="https" or not url.netloc:raise ValueError()
+        if url.scheme!="https" or not url.hostname or url.username is not None or url.password is not None:
+            raise ValueError()
+        _ = url.port  # Reject malformed port values.
     except (ValueError,TypeError,AttributeError):return None,"invalid"
     if expires<as_of:return None,"expired"
     if r["source_type"]!="employer":return None,"non_employer"

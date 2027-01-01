@@ -10,7 +10,10 @@ from fixtures import AS_OF
 
 class JobSearch:
     def __init__(self,jobs):
-        self.jobs=jobs
+        self.jobs=list(jobs)
+        jobs=self.jobs
+        if not jobs:
+            return
         docs=[f'{r["title"]} {r["description"]} {" ".join(r["skills"])}' for r in jobs]
         self.vectorizer=TfidfVectorizer(ngram_range=(1,2),stop_words="english",sublinear_tf=True)
         self.matrix=np.ascontiguousarray(self.vectorizer.fit_transform(docs).toarray(),dtype=np.float32)
@@ -21,6 +24,10 @@ class JobSearch:
     def eligible(self,job,level,mode,pay):
         return job["seniority"]==level and (mode=="any" or job["work_mode"]==mode) and job["salary_min"]>=pay
     def rank(self,query,skills,level,mode,min_salary,k=5,baseline=False):
+        if type(k) is not int or k < 0:
+            raise ValueError("k must be a nonnegative integer")
+        if not k or not self.jobs:
+            return []
         eligible=[i for i,row in enumerate(self.jobs) if self.eligible(row,level,mode,min_salary)]
         if not eligible:return []
         if baseline:

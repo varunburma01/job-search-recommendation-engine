@@ -46,7 +46,7 @@ Measured results from recorded_metrics.json:
 - search.py: FAISS retrieval, constrained ranking
 - evaluate.py: reproducible metrics
 - cli.py: command-line example
-- test_pipeline.py: 18 unit checks across ingestion, filters, ranking and determinism
+- test_pipeline.py: 23 unit checks (18 historical, five new edge-case tests) across ingestion, filters, ranking and determinism
 - results/: exact metrics, normalized records, ranked judgments, demo, test log
 
 ## Suggested extensions
@@ -58,7 +58,7 @@ Measured results from recorded_metrics.json:
 
 
 ## Backend and regression checks
-`search.py` now supports exact NumPy cosine fallback when FAISS is unavailable. See `current_evaluation.txt` and `current_tests.txt` for the fresh run in this workspace; `recorded_metrics.json`, `recorded_tests.txt` and `recorded_ranking_results.json` preserve older evidence. Existing `job_search.py` remains the separate minimal reconstruction. Re-running generates the `results/` directory.
+`search.py` now supports exact NumPy cosine fallback when FAISS is unavailable. See `current_evaluation.txt` and `current_tests.txt` for the fresh run in this workspace; `recorded_metrics.json`, `recorded_tests.txt` and `recorded_ranking_results.json` preserve older evidence. Existing `legacy/job_search.py` remains the separate minimal reconstruction. Re-running generates the `results/` directory.
 
 ## Engineering guide
 See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage, and release gates.
