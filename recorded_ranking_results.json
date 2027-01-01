@@ -1,0 +1,643 @@
+[
+  {
+    "id": "q01",
+    "query": "vector indexing semantic document relevance",
+    "skills": [
+      "Python",
+      "FAISS"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 90000,
+    "qrels": {
+      "search-1": 2,
+      "search-2": 1,
+      "agent-1": 1,
+      "recs-1": 1
+    },
+    "baseline": {
+      "ids": [
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-1",
+        "cloud-2"
+      ],
+      "ndcg_at_5": 0.21922102252603518,
+      "recall_at_5": 0.25,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "search-1",
+        "agent-1",
+        "recs-2",
+        "search-2",
+        "ml-1"
+      ],
+      "ndcg_at_5": 0.8903894887369824,
+      "recall_at_5": 0.75,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q02",
+    "query": "personalized recommendation matching ranked results",
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "SQL"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 100000,
+    "qrels": {
+      "recs-1": 2,
+      "recs-2": 2,
+      "search-1": 1
+    },
+    "baseline": {
+      "ids": [
+        "recs-1",
+        "agent-1",
+        "cloud-2",
+        "ml-1",
+        "recs-2"
+      ],
+      "ndcg_at_5": 0.7715039881147672,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "recs-2",
+        "ml-1",
+        "recs-1",
+        "search-1",
+        "agent-1"
+      ],
+      "ndcg_at_5": 0.9143091486983557,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q03",
+    "query": "chatbot document question answering language model",
+    "skills": [
+      "Python",
+      "LangChain",
+      "FAISS"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 95000,
+    "qrels": {
+      "agent-1": 2,
+      "agent-2": 2,
+      "search-1": 1
+    },
+    "baseline": {
+      "ids": [
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-1",
+        "cloud-2"
+      ],
+      "ndcg_at_5": 0.9072836011519267,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "agent-1",
+        "search-1",
+        "search-2",
+        "ml-1",
+        "backend-1"
+      ],
+      "ndcg_at_5": 0.6732934624429354,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q04",
+    "query": "dashboard business metrics visualization",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "Excel"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 75000,
+    "qrels": {
+      "data-1": 2,
+      "data-2": 2
+    },
+    "baseline": {
+      "ids": [
+        "data-2",
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-1"
+      ],
+      "ndcg_at_5": 0.6131471927654584,
+      "recall_at_5": 0.5,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "data-1",
+        "data-2",
+        "search-6",
+        "recs-1",
+        "ml-6"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q05",
+    "query": "supervised classifier validation predictive modeling",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Scikit-learn"
+    ],
+    "level": "junior",
+    "mode": "any",
+    "min_salary": 90000,
+    "qrels": {
+      "ml-1": 2,
+      "ml-2": 2,
+      "recs-2": 1
+    },
+    "baseline": {
+      "ids": [
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "backend-2",
+        "cloud-1"
+      ],
+      "ndcg_at_5": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    "context": {
+      "ids": [
+        "ml-1",
+        "ml-2",
+        "recs-2",
+        "recs-1",
+        "search-1"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q06",
+    "query": "web service REST endpoints relational database",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 90000,
+    "qrels": {
+      "backend-1": 2
+    },
+    "baseline": {
+      "ids": [
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-1",
+        "cloud-2"
+      ],
+      "ndcg_at_5": 0.5,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.3333333333333333
+    },
+    "context": {
+      "ids": [
+        "backend-1",
+        "search-1",
+        "search-2",
+        "recs-1",
+        "recs-2"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q07",
+    "query": "cloud deployment containers continuous integration",
+    "skills": [
+      "Docker",
+      "Git",
+      "Python"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 85000,
+    "qrels": {
+      "cloud-2": 2,
+      "cloud-1": 1
+    },
+    "baseline": {
+      "ids": [
+        "cloud-1",
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-2"
+      ],
+      "ndcg_at_5": 0.5950427489208391,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "cloud-2",
+        "cloud-1",
+        "search-1",
+        "search-2",
+        "data-1"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q08",
+    "query": "triage alerts authentication incident logs",
+    "skills": [
+      "Python",
+      "SIEM",
+      "SQL"
+    ],
+    "level": "junior",
+    "mode": "remote",
+    "min_salary": 80000,
+    "qrels": {
+      "security-1": 2,
+      "security-2": 2
+    },
+    "baseline": {
+      "ids": [
+        "agent-1",
+        "agent-2",
+        "backend-1",
+        "cloud-1",
+        "cloud-2"
+      ],
+      "ndcg_at_5": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    "context": {
+      "ids": [
+        "security-1",
+        "security-2",
+        "search-1",
+        "search-2",
+        "data-1"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q09",
+    "query": "document search ranking inverted index",
+    "skills": [
+      "Java",
+      "Elasticsearch"
+    ],
+    "level": "mid",
+    "mode": "remote",
+    "min_salary": 130000,
+    "qrels": {
+      "search-4": 2,
+      "recs-4": 1
+    },
+    "baseline": {
+      "ids": [
+        "recs-4",
+        "search-4",
+        "agent-4",
+        "backend-3",
+        "cloud-4"
+      ],
+      "ndcg_at_5": 0.7967075809905066,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "search-4",
+        "recs-4",
+        "agent-4",
+        "data-3",
+        "ml-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q10",
+    "query": "agent retrieval orchestration knowledge assistant",
+    "skills": [
+      "Python",
+      "LangChain",
+      "FAISS"
+    ],
+    "level": "mid",
+    "mode": "any",
+    "min_salary": 130000,
+    "qrels": {
+      "agent-3": 2,
+      "agent-4": 2,
+      "recs-3": 1,
+      "ml-3": 1
+    },
+    "baseline": {
+      "ids": [
+        "agent-4",
+        "agent-3",
+        "backend-3",
+        "backend-4",
+        "cloud-3"
+      ],
+      "ndcg_at_5": 0.8401851084845681,
+      "recall_at_5": 0.5,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "agent-4",
+        "recs-3",
+        "agent-3",
+        "search-3",
+        "recs-4"
+      ],
+      "ndcg_at_5": 0.8810783669439536,
+      "recall_at_5": 0.75,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q11",
+    "query": "cloud infrastructure provisioning reliability",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "level": "mid",
+    "mode": "any",
+    "min_salary": 140000,
+    "qrels": {
+      "cloud-4": 2,
+      "cloud-3": 2,
+      "ml-3": 1,
+      "security-4": 1
+    },
+    "baseline": {
+      "ids": [
+        "cloud-4",
+        "cloud-3",
+        "security-4",
+        "agent-3",
+        "agent-4"
+      ],
+      "ndcg_at_5": 0.9260446319296772,
+      "recall_at_5": 0.75,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "cloud-4",
+        "cloud-3",
+        "security-4",
+        "ml-3",
+        "backend-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q12",
+    "query": "data warehouse transformations and analytics models",
+    "skills": [
+      "SQL",
+      "dbt",
+      "Python"
+    ],
+    "level": "mid",
+    "mode": "any",
+    "min_salary": 120000,
+    "qrels": {
+      "data-3": 2,
+      "data-4": 2
+    },
+    "baseline": {
+      "ids": [
+        "data-3",
+        "data-4",
+        "agent-3",
+        "agent-4",
+        "backend-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "data-3",
+        "data-4",
+        "security-3",
+        "recs-4",
+        "search-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q13",
+    "query": "recommendation ranking personalized listings",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "FAISS"
+    ],
+    "level": "mid",
+    "mode": "any",
+    "min_salary": 140000,
+    "qrels": {
+      "recs-3": 2,
+      "recs-4": 2,
+      "search-3": 2,
+      "agent-4": 1
+    },
+    "baseline": {
+      "ids": [
+        "recs-4",
+        "agent-3",
+        "agent-4",
+        "backend-3",
+        "backend-4"
+      ],
+      "ndcg_at_5": 0.5129358148703672,
+      "recall_at_5": 0.5,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "recs-3",
+        "search-3",
+        "recs-4",
+        "ml-4",
+        "agent-4"
+      ],
+      "ndcg_at_5": 0.9935774939007994,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q14",
+    "query": "security alerts detection pipelines",
+    "skills": [
+      "Python",
+      "SIEM",
+      "SQL"
+    ],
+    "level": "mid",
+    "mode": "remote",
+    "min_salary": 130000,
+    "qrels": {
+      "security-3": 2
+    },
+    "baseline": {
+      "ids": [
+        "security-3",
+        "agent-4",
+        "backend-3",
+        "cloud-4",
+        "data-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "security-3",
+        "data-3",
+        "recs-4",
+        "ml-3",
+        "backend-3"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q15",
+    "query": "java spring relational services rest endpoints",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "SQL"
+    ],
+    "level": "junior",
+    "mode": "onsite",
+    "min_salary": 100000,
+    "qrels": {
+      "backend-2": 2
+    },
+    "baseline": {
+      "ids": [
+        "backend-2",
+        "ml-2"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "backend-2",
+        "ml-2"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  },
+  {
+    "id": "q16",
+    "query": "machine learning inference model deployment monitoring",
+    "skills": [
+      "Python",
+      "Docker",
+      "AWS"
+    ],
+    "level": "mid",
+    "mode": "remote",
+    "min_salary": 140000,
+    "qrels": {
+      "ml-3": 2,
+      "backend-3": 1,
+      "cloud-4": 1
+    },
+    "baseline": {
+      "ids": [
+        "ml-3",
+        "agent-4",
+        "backend-3",
+        "cloud-4",
+        "recs-4"
+      ],
+      "ndcg_at_5": 0.9515234565959557,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    "context": {
+      "ids": [
+        "ml-3",
+        "backend-3",
+        "cloud-4",
+        "search-4",
+        "agent-4"
+      ],
+      "ndcg_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  }
+]

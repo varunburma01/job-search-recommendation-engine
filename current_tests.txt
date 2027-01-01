@@ -1,0 +1,26 @@
+Command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest -v test_pipeline
+Exit code: 0
+
+test_accepted (test_pipeline.PipelineTests.test_accepted) ... ok
+test_agencies (test_pipeline.PipelineTests.test_agencies) ... ok
+test_count_reconciliation (test_pipeline.PipelineTests.test_count_reconciliation) ... ok
+test_duplicates (test_pipeline.PipelineTests.test_duplicates) ... ok
+test_expired (test_pipeline.PipelineTests.test_expired) ... ok
+test_filter_constraints (test_pipeline.PipelineTests.test_filter_constraints) ... ok
+test_invalid (test_pipeline.PipelineTests.test_invalid) ... ok
+test_invalid_salary (test_pipeline.PipelineTests.test_invalid_salary) ... ok
+test_malformed_json (test_pipeline.PipelineTests.test_malformed_json) ... ok
+test_missing_metadata (test_pipeline.PipelineTests.test_missing_metadata) ... ok
+test_no_results (test_pipeline.PipelineTests.test_no_results) ... ok
+test_perfect_metrics (test_pipeline.PipelineTests.test_perfect_metrics) ... ok
+test_rank_determinism (test_pipeline.PipelineTests.test_rank_determinism) ... ok
+test_rank_limit (test_pipeline.PipelineTests.test_rank_limit) ... ok
+test_rank_unique (test_pipeline.PipelineTests.test_rank_unique) ... ok
+test_skills_normalized (test_pipeline.PipelineTests.test_skills_normalized) ... ok
+test_total_input (test_pipeline.PipelineTests.test_total_input) ... ok
+test_url_normalization (test_pipeline.PipelineTests.test_url_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.056s
+
+OK
