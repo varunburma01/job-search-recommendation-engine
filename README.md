@@ -65,3 +65,5 @@ See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage
 
 ## Development note
 The December 2026 implementation and fixture evaluations were developed with AI assistance. The ranking evidence is from those experiments; independent relevance judgments and personal reproduction remain future work.
+
+Personal reproduction and extension tasks: [contribution record](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/CONTRIBUTIONS.md#job-recommendation).

@@ -1,4 +1,4 @@
-"""New AI-assisted job discovery/recommendation reconstruction.
+"""Legacy job discovery/recommendation reconstruction.
 Includes local TF-IDF retrieval, preference ranking, deduplication, and a review queue.
 Synthetic jobs only; no live scraping or automated applications. Install scikit-learn.
 Run python job_search.py. Previous benchmark scores are not asserted.
